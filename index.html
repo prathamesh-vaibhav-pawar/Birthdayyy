@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Surprise Awaits 🎁</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: 'Comic Sans MS', cursive;
+            text-align: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        .open-btn {
+            background: white;
+            color: #ff4c4c;
+            padding: 15px 25px;
+            font-size: 1.5rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .open-btn:hover {
+            background: #ffe5e5;
+            transform: scale(1.05);
+        }
+        .emoji {
+            font-size: 5rem;
+            animation: bounce 1s infinite;
+            margin-bottom: 20px;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="emoji">📩</div>
+    <h1>Someone sent you a special letter...</h1>
+    <p>Click the button below to open your surprise 🎉</p>
+    <button class="open-btn" onclick="window.location.href='main.html'">Open Card</button>
+</body>
+</html>
